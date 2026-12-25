@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Admission Page</title>
+    <style>
+    body {
+      font-family: "Times New Roman", Times, serif;
+      margin: 20px auto;
+      max-width: 750px;
+    }
+
+    header, footer {
+      background-color: #1a237e;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 28px;
+    }
+
+    footer {
+      padding: 10px;
+      margin-top: 20px;
+      font-size: 14px;
+    }
+
+    main {
+      width: 75%;
+      margin: 0 auto;
+    }
+
+    h2 {
+      margin-top: 25px;
+      margin-bottom: 10px;
+    }
+
+    /* Table Styling */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 20px;
+    }
+
+    caption {
+      margin-bottom: 5px;
+      font-size: 15px;
+    }
+
+    th, td {
+      border: 1px solid #999;
+      padding: 6px 10px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #e8eaf6;
+      text-align: center;
+    }
+
+    /* Form Styling */
+    fieldset {
+      border: 1px solid #888;
+      padding: 15px;
+    }
+
+    input[type="text"],
+    input[type="email"] {
+      width: 240px;
+      padding: 4px;
+      margin-top: 3px;
+    }
+
+    select {
+      padding: 3px 6px;
+      margin-top: 3px;
+    }
+
+    textarea {
+      width: 90%;
+      height: 55px;
+      margin-top: 3px;
+    }
+
+    button {
+      padding: 4px 10px;
+      margin-top: 5px;
+    }
+  </style>
+</head>
+<body>
+    <header>
+    <h1>ABC College Admission 2026</h1>
+  </header>
+  <main>
+    <section>
+      <h2>Courses and Fees</h2>
+      <table>
+        <caption>Available Courses</caption>
+        <thead>
+          <tr>
+            <th>Course</th>
+            <th>Seats</th>
+            <th>Fees</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>B.Tech CSE</td>
+            <td>120</td>
+            <td>₹90,000</td>
+          </tr>
+          <tr>
+            <td>BCA</td>
+            <td>60</td>
+            <td>₹45,000</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+    <section>
+      <form action="#" method="POST">
+        <fieldset>
+          <legend>Application Form</legend>
+
+          <label for="name">Name:</label><br>
+          <input type="text" id="name" name="name" required><br><br>
+
+          <label for="email">Email:</label><br>
+          <input type="email" id="email" name="email" required><br><br>
+
+          <label for="course">Course:</label><br>
+          <select id="course" name="course" required>
+            <option value="btech">B.Tech CSE</option>
+            <option value="bca">BCA</option>
+          </select><br><br>
+
+          <label for="statement">Statement:</label><br>
+          <textarea id="statement" name="statement" required></textarea><br><br>
+
+          <button type="submit">Apply</button>
+        </fieldset>
+      </form>
+    </section>
+  </main>
+  <footer>
+    &copy; 2026 ABC College
+  </footer>
+
+</body>
+</html>
